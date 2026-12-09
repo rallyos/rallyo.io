@@ -1,821 +1,495 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  
   <url>
     <loc>https://rallyo.io/things/</loc>
     <lastmod>2023-04-09T14:37:12+03:00</lastmod>
     <priority>0</priority>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/brazil/</loc>
     <lastmod>2023-04-09T14:37:12+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/</loc>
     <lastmod>2023-04-09T14:37:12+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/song-exploder-the-cranberries/</loc>
     <lastmod>2023-04-09T14:27:21+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/diablo4-beta/</loc>
     <lastmod>2023-04-09T13:55:47+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/taxi-driver-soundtrack/</loc>
     <lastmod>2023-04-09T13:25:04+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/ulysses/</loc>
     <lastmod>2023-03-04T13:54:26+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/mad-max-fury-road/</loc>
     <lastmod>2023-03-04T13:54:18+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/truth-about-february/</loc>
     <lastmod>2023-03-04T13:54:11+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/severance/</loc>
     <lastmod>2023-03-04T13:54:03+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/spotify-automix/</loc>
     <lastmod>2023-03-04T13:53:57+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/lisbon/</loc>
     <lastmod>2023-03-04T13:53:45+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/disney-plus/</loc>
     <lastmod>2023-03-04T13:53:39+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/malenia-on-dance-pad-and-controller/</loc>
     <lastmod>2023-03-04T13:53:12+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/letterboxd/</loc>
     <lastmod>2023-03-04T13:50:32+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/rimworld/</loc>
     <lastmod>2023-03-04T11:57:36+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/retro-christmas-commercials/</loc>
     <lastmod>2023-03-04T11:57:25+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/neovim/</loc>
     <lastmod>2023-03-04T11:56:49+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/what-future/</loc>
     <lastmod>2023-03-04T11:56:34+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/philip-dick-electric-dreams/</loc>
     <lastmod>2023-03-04T11:56:23+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/trey-kennedy-sketches/</loc>
     <lastmod>2023-03-04T11:56:09+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/neil-frances/</loc>
     <lastmod>2023-03-04T11:55:50+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/atlas-obscura/</loc>
     <lastmod>2023-03-04T11:55:40+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/craziest-stoppage-time/</loc>
     <lastmod>2023-03-04T10:51:37+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/apple-watch/</loc>
     <lastmod>2023-03-04T10:51:22+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/pink-panther/</loc>
     <lastmod>2023-03-04T10:51:10+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/trains/</loc>
     <lastmod>2023-03-04T10:50:59+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/seinfeld-merv-griffin/</loc>
     <lastmod>2023-03-04T10:49:56+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/obsidian/</loc>
     <lastmod>2023-03-04T10:46:45+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/cautionary-tales/</loc>
     <lastmod>2023-03-04T10:46:31+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/calorie-counting/</loc>
     <lastmod>2023-03-04T10:46:24+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/song-exploder/</loc>
     <lastmod>2023-03-04T10:45:19+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/beard-meats-food/</loc>
     <lastmod>2023-03-04T10:44:55+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/snarky-puppy-we-like-it-here/</loc>
     <lastmod>2023-03-04T10:44:28+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/crew-dragon-docking-speech/</loc>
     <lastmod>2023-03-04T10:43:18+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/arctic-monkeys-burgas/</loc>
     <lastmod>2023-03-04T10:42:38+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/carbot-animations/</loc>
     <lastmod>2023-03-04T10:42:26+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/my-skating-playlist/</loc>
     <lastmod>2023-03-04T10:42:07+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/episodes-in-a-confined-setting/</loc>
     <lastmod>2023-03-04T10:41:49+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/jump-rope/</loc>
     <lastmod>2023-03-04T10:41:19+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/rowing-on-lofi/</loc>
     <lastmod>2023-03-04T10:41:08+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/mf-doom-lofi/</loc>
     <lastmod>2023-03-04T00:06:05+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/99-percent-invisible/</loc>
     <lastmod>2023-03-04T00:05:55+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/electric-scooters/</loc>
     <lastmod>2023-03-04T00:05:43+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/mentour-pilot-videos/</loc>
     <lastmod>2023-03-04T00:05:29+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/rewatching-fringe/</loc>
     <lastmod>2023-03-04T00:05:14+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/vince-staples-new-album/</loc>
     <lastmod>2023-03-04T00:05:02+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/biking-for-lunch/</loc>
     <lastmod>2023-03-04T00:04:45+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/music-in-south-park/</loc>
     <lastmod>2023-03-04T00:04:32+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/deluxemusichd-lounge-night/</loc>
     <lastmod>2023-03-04T00:04:21+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/russian-doll/</loc>
     <lastmod>2023-03-04T00:03:54+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/frequent-flights-in-spring/</loc>
     <lastmod>2023-03-04T00:03:39+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/elden-ring-godskin-apostles-music/</loc>
     <lastmod>2023-03-03T23:57:04+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/new-longboard/</loc>
     <lastmod>2023-03-03T23:56:19+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/r-place/</loc>
     <lastmod>2023-03-03T23:56:06+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/dirtiest-trombone-solo/</loc>
     <lastmod>2023-03-03T23:55:51+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/standing-on-a-comet/</loc>
     <lastmod>2023-03-03T23:55:33+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/elden-ring/</loc>
     <lastmod>2023-03-03T23:54:54+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/warcraft-orchestra/</loc>
     <lastmod>2023-03-03T23:54:46+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/2022-08/</loc>
     <lastmod>2023-03-03T23:54:29+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/dark-souls-3/</loc>
     <lastmod>2023-03-03T23:54:16+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/shadow-the-jewels/</loc>
     <lastmod>2023-03-03T23:53:56+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/eternal-sunshine-of-the-spotless-mind/</loc>
     <lastmod>2023-03-03T23:51:29+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/the-normies-channel/</loc>
     <lastmod>2023-03-03T23:50:13+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/back-to-todoist/</loc>
     <lastmod>2023-03-03T23:47:59+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/chess/</loc>
     <lastmod>2023-03-03T23:47:01+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/queens-gambit/</loc>
     <lastmod>2023-03-03T23:44:35+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/years-and-years-tv-show/</loc>
     <lastmod>2023-03-03T23:40:39+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/philips-hue/</loc>
     <lastmod>2023-03-03T23:39:30+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/travel-alone-idea-on-youtube/</loc>
     <lastmod>2023-03-03T23:37:58+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/killakaytv-youtube-channel/</loc>
     <lastmod>2023-03-03T23:36:33+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/dark-souls-2-no-hit/</loc>
     <lastmod>2023-03-03T23:32:51+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/tenet/</loc>
     <lastmod>2023-03-03T23:30:34+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/dark-souls-2/</loc>
     <lastmod>2023-03-03T23:24:43+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/mechanical-keyboards/</loc>
     <lastmod>2023-01-09T22:33:14+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/rdcworld1-skits-on-youtube/</loc>
     <lastmod>2023-01-09T22:30:29+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/maniac/</loc>
     <lastmod>2023-01-09T21:59:20+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/what-are-you-listening-to-videos/</loc>
     <lastmod>2023-01-09T21:57:59+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/xiamoanyc-videos/</loc>
     <lastmod>2023-01-09T21:55:20+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/seinfeld/</loc>
     <lastmod>2023-01-08T15:39:18+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/squid-game/</loc>
     <lastmod>2023-01-08T15:22:02+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/diablo-2-resurrected/</loc>
     <lastmod>2023-01-08T15:09:30+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/lets-encrypt/</loc>
     <lastmod>2022-12-31T13:02:43+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/back-to-things3/</loc>
     <lastmod>2022-12-30T20:21:43+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/radio-mirror-park/</loc>
     <lastmod>2022-12-30T20:01:43+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/office-ladies-podcast-animated/</loc>
     <lastmod>2022-12-30T19:41:43+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/dark-souls/</loc>
     <lastmod>2022-08-21T16:00:43+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/blade-runner-8-hours/</loc>
     <lastmod>2022-08-21T15:41:43+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/3d-printed-simpsons-tv/</loc>
     <lastmod>2022-01-16T13:46:19+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/olympics/</loc>
     <lastmod>2022-01-16T13:45:43+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/flash-fm/</loc>
     <lastmod>2021-09-05T11:52:41+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/classic-wwe-videos/</loc>
     <lastmod>2021-09-05T11:51:12+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/ynab-budgeting/</loc>
     <lastmod>2021-09-05T11:51:04+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/lo-fi-biggie/</loc>
     <lastmod>2021-09-05T11:50:27+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/superstars-arsenio-hall-show/</loc>
     <lastmod>2021-09-05T00:05:33+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/radio-los-santos/</loc>
     <lastmod>2021-09-05T00:04:51+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/history-of-earth-channel/</loc>
     <lastmod>2021-09-05T00:04:13+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/bicycling/</loc>
     <lastmod>2021-09-04T23:35:08+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/south-park-vaccination-special/</loc>
     <lastmod>2021-09-04T20:27:27+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/no-mans-sky/</loc>
     <lastmod>2021-09-04T11:18:47+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/vaccines/</loc>
     <lastmod>2021-09-04T11:18:30+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/all-gas-no-brakes/</loc>
     <lastmod>2021-09-04T11:18:20+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/synthwave-videos/</loc>
     <lastmod>2021-09-04T11:17:53+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/owning-game-console/</loc>
     <lastmod>2021-09-04T11:17:37+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/new-parliament/</loc>
     <lastmod>2021-05-04T22:11:44+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/elections/</loc>
     <lastmod>2021-05-04T21:28:39+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/science-memes/</loc>
     <lastmod>2021-05-03T20:31:27+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/japanese-breakfast-new-single/</loc>
     <lastmod>2021-05-03T19:51:08+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/skating-in-the-sun/</loc>
     <lastmod>2021-05-02T15:54:37+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/conan-remotes/</loc>
     <lastmod>2021-05-02T15:49:58+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/learning-a-new-programming-language/</loc>
     <lastmod>2021-05-02T15:49:45+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/nf/</loc>
     <lastmod>2021-05-02T15:47:20+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/ftl-faster-than-light/</loc>
     <lastmod>2021-04-07T20:23:18+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/algorithmic-code-challenges/</loc>
     <lastmod>2021-04-07T20:22:09+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/justina-valentine-freestyle/</loc>
     <lastmod>2021-04-07T20:17:26+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/failing-on-important-interview/</loc>
     <lastmod>2021-04-07T20:14:34+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/illusions-of-time/</loc>
     <lastmod>2021-04-07T20:10:04+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/anki-flashcards/</loc>
     <lastmod>2021-04-07T19:42:45+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/not-just-bikes/</loc>
     <lastmod>2021-01-10T12:52:38+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/darkest-dungeon/</loc>
     <lastmod>2021-01-09T19:18:22+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/honeypot-documentaries/</loc>
     <lastmod>2021-01-09T13:40:35+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/walking-at-night-videos/</loc>
     <lastmod>2020-12-10T14:54:16+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/bear/</loc>
     <lastmod>2020-12-10T08:26:01+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/how-to-with-john-wilson/</loc>
     <lastmod>2020-12-09T20:55:24+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/stopped-using-facebook/</loc>
     <lastmod>2020-12-07T18:58:44+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/posts/</loc>
     <lastmod>2020-11-28T19:51:09+02:00</lastmod>
     <priority>0</priority>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/categories/</loc>
     <lastmod>2020-11-28T19:51:09+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/categories/featured/</loc>
     <lastmod>2020-11-28T19:51:09+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/categories/free-form/</loc>
     <lastmod>2020-11-28T19:51:09+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/posts/how-i-spent-my-year-of-unemployment/</loc>
     <lastmod>2020-11-28T19:51:09+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/skating-in-the-night-during-pandemic/</loc>
     <lastmod>2020-11-14T19:50:19+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/minecraft-atmospheric-videos/</loc>
     <lastmod>2020-11-14T19:48:41+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/beach-house-bloom/</loc>
     <lastmod>2020-11-14T19:46:40+02:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/waking-up-early/</loc>
     <lastmod>2020-11-07T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/inter-typeface/</loc>
     <lastmod>2020-10-27T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/brain-fm/</loc>
     <lastmod>2020-10-20T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/forest/</loc>
     <lastmod>2020-10-05T20:21:36+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/notebooks/</loc>
     <lastmod>2020-09-23T19:05:10+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/the-changelog-podcast/</loc>
     <lastmod>2020-09-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/codewars/</loc>
     <lastmod>2020-09-22T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/taking-a-time-off/</loc>
     <lastmod>2020-08-31T20:47:25+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/longboards/</loc>
     <lastmod>2020-08-31T20:47:14+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/fall-guys/</loc>
     <lastmod>2020-08-31T20:47:03+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/illustrations-for-everyone/</loc>
     <lastmod>2020-08-31T20:46:45+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/gta-vice-city-radios/</loc>
     <lastmod>2020-08-31T20:24:53+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/having-a-cheat-reward-days/</loc>
     <lastmod>2020-08-31T20:15:28+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/six-problems-with-our-school-system/</loc>
     <lastmod>2020-08-31T20:08:17+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/protests/</loc>
     <lastmod>2020-08-31T19:38:14+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/world-of-warcraft/</loc>
     <lastmod>2020-08-04T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/typewriter-businesses/</loc>
     <lastmod>2020-07-09T12:15:18+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/every-frame-a-painting/</loc>
     <lastmod>2020-07-09T11:08:29+03:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/the-underground-hip-hop-mixes/</loc>
     <lastmod>2020-06-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/zach-and-the-off-camera-show/</loc>
     <lastmod>2020-06-14T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/internet-historian-engoodening-of-no-mans-sky/</loc>
     <lastmod>2020-06-07T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/habitica/</loc>
     <lastmod>2020-06-02T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/posts/starting-a-new-things-series/</loc>
     <lastmod>2020-05-24T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/things/tmuxinator/</loc>
     <lastmod>2020-05-24T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/posts/warpaint/</loc>
     <lastmod>2014-12-31T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/categories/bits-bytes/</loc>
     <lastmod>2013-10-17T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/posts/bookmarko/</loc>
     <lastmod>2013-10-17T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/posts/tuesday/</loc>
     <lastmod>2013-10-04T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/posts/simplexpenses/</loc>
     <lastmod>2013-01-24T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://rallyo.io/tags/</loc>
   </url>
-  
 </urlset>

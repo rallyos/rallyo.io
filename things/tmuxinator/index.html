@@ -29,8 +29,7 @@ I will probably sound like one of these cheesy TV shop commercials that want you
   <header class="header">
   <nav class="nav">
     <div>
-      
-      <a href="/"><img id="logo" src="https://rallyo.io/img/logo.png" height="72"/></a>
+      <a id="logo" href="/">R.</a>
     </div>
     <ul class="nav-list">
       <li class="nav-list-item"><a class="nav-list-item-link home" href="/">~</a></li>
@@ -61,27 +60,18 @@ I will probably sound like one of these cheesy TV shop commercials that want you
     </header>
     <div>
       <article id="content">
-         <p><img src="https://user-images.githubusercontent.com/289949/44366875-1a6cee00-a49c-11e8-9322-76e70df0c88b.gif" alt="Tmuxinator example usage" /></p>
-
+         <p><img src="https://user-images.githubusercontent.com/289949/44366875-1a6cee00-a49c-11e8-9322-76e70df0c88b.gif" alt="Tmuxinator example usage"></p>
 <p>Here we go, issue 1.</p>
-
 <p>I will probably sound like one of these cheesy TV shop commercials that want you to call in the next 5 minutes for a great deal, but hear me out. Chance is you&rsquo;ve already seen this tool in the newsletters you follow.</p>
-
 <p>If you, like me, are working on multiple projects on your machine that require different environments and <a href="https://github.com/tmux/tmux/wiki">tmux</a> keybindings are not a stopper for you, then you definitely must give <a href="https://github.com/tmuxinator/tmuxinator/">Tmuxinator</a> a try.</p>
-
 <p>Their readme starts with the simple sentence:</p>
-
 <blockquote>
 <p>‌Create and manage tmux sessions easily.</p>
 </blockquote>
-
 <p>But there&rsquo;s more power to this than it seems.</p>
-
 <p>With <a href="https://github.com/tmuxinator/tmuxinator/">Tmuxinator</a> you can set up config files for every project you work on, you basically configure how to split your tmux panes and what to be run in each one when you start a session. In the above above example you can see how it works for Rails environments.</p>
-
 <p>Here&rsquo;s my simple config for this site. My first pane always fires up the editor, while the other ones provide me a quick way of doing things like running a server, console or git.</p>
-
-<pre><code>name: home
+<pre tabindex="0"><code>name: home
 root: ~/code/dimitarralev/
 
 startup_window: editor
@@ -98,9 +88,7 @@ windows:
             - ctop
             - git pull &amp;&amp; tig
             - buku
-</code></pre>
-
-<p>Sprinkle on it some of your useful terminal magic like aliases and you can effectively switch between projects in a matter of seconds.</p>
+</code></pre><p>Sprinkle on it some of your useful terminal magic like aliases and you can effectively switch between projects in a matter of seconds.</p>
 
       </article>
     </div>
