@@ -1,6 +1,6 @@
 {{ $links_length := (len .work.links)  }}
 <div class="featured-box-content">
-  <h3 class="featured-heading">{{ .work.title }}</h3>
+  <h3 class="featured-heading">{{ partial "icon.html" .work.icon }} {{ .work.title }}</h3>
     <div>
     {{ range $index, $element := .work.links }}
         <a class="featured-heading-link" rel='noopener noreferrer' href="{{ .url }}">{{ .name }}</a>

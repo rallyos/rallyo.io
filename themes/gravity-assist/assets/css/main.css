@@ -85,7 +85,29 @@ a:hover {
   margin-bottom: 20px;
 }
 #logo {
+  display: block;
   margin: 11px 0 8px;
+  font-family: Avenir, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 72px;
+  letter-spacing: -1px;
+  text-decoration: none;
+}
+#logo::after {
+  content: "";
+  display: inline-block;
+  width: .38em;
+  height: .1em;
+  margin-left: .05em;
+  background: currentColor;
+  animation: logo-blink 1.1s steps(1) infinite;
+}
+@keyframes logo-blink {
+  50% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #logo::after { animation: none; }
 }
 .nav {
   display: flex;
@@ -252,6 +274,16 @@ a:hover {
     font-weight: 900;
     letter-spacing: 0.05em;
     cursor: default;
+}
+.icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}
+.about-heading .icon-hand {
+  width: 0.9em;
+  height: 0.9em;
+  transform: rotate(-12deg);
 }
 .featured-heading-link {
     font-size: 1.15em;
@@ -435,7 +467,8 @@ footer {
     font-size: 0.85em;
   }
   #logo {
-    height: 50px;
+    font-size: 50px;
+    line-height: 50px;
   }
 }
 
