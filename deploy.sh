@@ -1,4 +1,6 @@
 #!/bin/sh
+# Stop on the first failing command, so a broken build fails the workflow
+set -e
 # https://gohugo.io/hosting-and-deployment/hosting-on-github/#build-and-deployment
 
 echo "Deleting public folders"
@@ -24,7 +26,11 @@ git config --local user.name "Dimitar Ralev"
 echo "Publishing..."
 cd public
 git add --all
-git commit -m “Publish”
-git push --force "${remote_repo}"
+if git diff --cached --quiet; then
+  echo "No changes to publish"
+else
+  git commit -m “Publish”
+  git push --force "${remote_repo}"
+fi
 
 echo "Done"
