@@ -1,5 +1,5 @@
 <div class="featured-box-content">
-    <h3 class="featured-heading">{{ .public_work.title }}</h3>
+    <h3 class="featured-heading">{{ partial "icon.html" .public_work.icon }} {{ .public_work.title }}</h3>
     <ul class="public-work-list">
     {{ range $index, $item := .public_work.links }}
         <li>

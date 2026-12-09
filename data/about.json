@@ -1,6 +1,7 @@
 {
     "public_work": {
-        "title": "🌐 public work",
+        "title": "public work",
+        "icon": "globe",
         "links": [
             { "name": "kotaicode/resource-booking-operator", "url": "https://github.com/kotaicode/resource-booking-operator" },
             { "name": "rallyos/subalogue", "url": "https://github.com/rallyos/subalogue" },
@@ -9,15 +10,17 @@
         ]
     },
     "current_focus": {
-        "title": "🕒 current focus",
+        "title": "current focus",
+        "icon": "clock",
         "focus": {
             "name": "minibit.studio", "url": "https://minibit.studio/"
         }
     },
     "work": {
-        "title": "🔖 recommended read",
+        "title": "recommended read",
+        "icon": "bookmark",
         "links": [
-            { "name": "How I Spent My Year of Unemployment", "url": "posts/how-i-spent-my-year-of-unemployment/" }
+            { "name": "Starting a new “Things” series", "url": "posts/starting-a-new-things-series/" }
         ]
     },
     "networks": {
